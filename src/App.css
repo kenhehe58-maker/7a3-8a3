@@ -1,0 +1,9 @@
+.desk {
+  @apply w-20 h-14 rounded-lg flex items-center justify-center text-sm font-bold shadow-md;
+}
+
+/* Chữ "Hành lang" xoay dọc */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
